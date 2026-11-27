@@ -9,7 +9,7 @@ import Saved from './Pages/Saved'
 import Download from './Pages/Download'
 import Pnf from './Pages/Pnf'
 import View from './Pages/View'
-import Home from './pages/Home'
+import Home from './Pages/Home'
 
 function App() {
   
