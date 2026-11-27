@@ -3,7 +3,7 @@ import { Box, Stack } from '@mui/material'
 
 import React from 'react'
 import ResumeInput from '../Components/ResumeInput'
-import Preview from '../components/Preview'
+import Preview from '../Components/Preview'
 import { useState } from 'react'
 
 
